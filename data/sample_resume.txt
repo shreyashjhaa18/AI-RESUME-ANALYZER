@@ -1,0 +1,36 @@
+FICTIONAL SAMPLE RESUME - created for demonstration only. Not a real person.
+
+Aarav Mehta
+B.Tech Computer Science (Data Science), 3rd Year
+aarav.mehta@example.com | github.com/example-aarav
+
+SKILLS
+Programming: Python, C++, Java, SQL
+Data: pandas, NumPy, Matplotlib, scikit-learn, basic statistics
+Tools: Git, GitHub, Streamlit, Flask, HTML, CSS
+Fundamentals: Data Structures and Algorithms, OOP, DBMS
+
+PROJECTS
+House Price Predictor
+Built a regression model in Python using pandas and scikit-learn on a public housing dataset
+with 20,000 rows. Compared linear regression and random forest and reached an R2 score of 0.82
+on the test set. Presented the results in a Streamlit app.
+
+Student Notes Manager
+Created a small web application with Flask, HTML and CSS where users can add and search notes.
+Stored data in SQLite and wrote SQL queries for searching and sorting.
+
+Library Management System
+Implemented a console application in Java using OOP concepts such as inheritance and interfaces.
+
+EDUCATION
+B.Tech in Computer Science (Data Science), Fictional Institute of Technology, 2023 - 2027
+CGPA: 8.1 / 10
+
+CERTIFICATIONS
+Introduction to Machine Learning (online course, fictional)
+Python for Data Analysis (online course, fictional)
+
+ACHIEVEMENTS
+Solved 150+ problems on coding practice platforms using Python and C++.
+Member of the college coding club.

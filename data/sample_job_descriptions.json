@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Python Developer (fictional sample)",
+    "description": "We are looking for a Python Developer to join our backend team. You will design, build and maintain web services using Python and Flask or Django, and expose them as REST APIs. Requirements: strong knowledge of Python, OOP, and data structures and algorithms; experience with SQL databases and DBMS concepts; version control using Git and GitHub; familiarity with Docker and Linux is a plus. You will write clean, tested code and work with the team on code reviews. Basic knowledge of HTML and JavaScript is useful for working with the front-end team."
+  },
+  {
+    "title": "Data Analyst (fictional sample)",
+    "description": "The Data Analyst will turn raw business data into clear insights. Responsibilities include data analysis with Python and pandas, writing SQL queries, cleaning datasets, and building dashboards in Power BI or Tableau. Requirements: solid understanding of statistics, experience with Excel, and data visualization skills using Matplotlib or Plotly. You should be able to explain findings to non-technical stakeholders. Knowledge of NumPy and basic machine learning is an advantage."
+  },
+  {
+    "title": "Machine Learning Intern (fictional sample)",
+    "description": "We are hiring a Machine Learning Intern to help build and evaluate models. You will work with Python, NumPy, pandas and scikit-learn to train models, and learn deep learning with TensorFlow or PyTorch. Requirements: understanding of machine learning fundamentals, statistics, and NLP basics; ability to use Git and GitHub; good problem solving with data structures and algorithms. Experience with a project that uses machine learning, such as a classifier or a recommender, is a plus. You may also deploy a small demo using Streamlit or FastAPI."
+  }
+]
